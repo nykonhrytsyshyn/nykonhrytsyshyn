@@ -74,7 +74,7 @@ jobs:
 
       # Activity graph
       - name: "Run: Generate activity graph (dark)"
-        uses: maurodesouza/github-readme-activity-graph-action@v1.1.0
+        uses: maurodesouza/github-readme-activity-graph-action@v1.1.1
         with:
           token: ${{ secrets.STATS_PAT }}
           username: ${{ github.repository_owner }}
@@ -82,7 +82,7 @@ jobs:
           output_path: "assets/profile/activity-graph.svg"
 
       - name: "Run: Generate activity graph (light)"
-        uses: maurodesouza/github-readme-activity-graph-action@v1.1.0
+        uses: maurodesouza/github-readme-activity-graph-action@v1.1.1
         with:
           token: ${{ secrets.STATS_PAT }}
           username: ${{ github.repository_owner }}
